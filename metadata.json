@@ -1,0 +1,6 @@
+{
+  "name": "Portal Informasi SMKN 46 Jakarta",
+  "description": "Sistem Informasi Terpadu & Smart Display Lobby SMKN 46 Jakarta (Cipinang Pulo, Jatinegara). Manajemen jadwal apel lapangan, alur KBM 2 waktu istirahat, dan denah pembagian kelas kejuruan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
